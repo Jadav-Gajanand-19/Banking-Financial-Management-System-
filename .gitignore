@@ -1,0 +1,18 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local database exports / backups
+*.sql.gz
+*.dump
+*.bak
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
